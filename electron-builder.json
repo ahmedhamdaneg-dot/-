@@ -1,0 +1,14 @@
+{
+  "appId": "com.almakhzan.alshamel",
+  "productName": "AlMakhzan",
+  "directories": { "output": "release" },
+  "files": ["dist/**/*", "electron/**/*", "package.json", "!**/node_modules/**"],
+  "win": { "icon": "electron/icon.png", "target": ["nsis", "portable"] },
+  "nsis": {
+    "artifactName": "AlMakhzan-Setup-${version}-${arch}.${ext}",
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "shortcutName": "المخزن الشامل"
+  },
+  "portable": { "artifactName": "AlMakhzan-Portable-${version}-${arch}.${ext}" }
+}
